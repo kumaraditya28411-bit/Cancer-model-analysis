@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cancer Prediction System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>🩺 Breast Cancer Prediction</h2>
+        <p>Enter patient tumor measurements below:</p>
+
+        <form id="predictionForm">
+            <div class="input-group">
+                <label for="radius">Radius Mean:</label>
+                <input type="number" id="radius" value="17.99" step="any" required>
+            </div>
+
+            <div class="input-group">
+                <label for="texture">Texture Mean:</label>
+                <input type="number" id="texture" value="10.38" step="any" required>
+            </div>
+
+            <button type="submit" id="predictBtn">Analyze Tumor</button>
+        </form>
+
+        <div id="resultBox" class="result-box hidden">
+            <p id="predictionText"></p>
+            <p id="confidenceText"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
